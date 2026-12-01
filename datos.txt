@@ -1,2 +1,4 @@
 Nombre: Santiago
+Carrera: Desarrollo de software
+Curso: Laboratorio Git
 // archivo de texto
