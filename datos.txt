@@ -1,2 +1,2 @@
-NOmbre: Santiago
+Nombre: Santiago
 // archivo de texto
